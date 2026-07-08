@@ -1,0 +1,6 @@
+order_id,customer_id,store_id,order_date,order_status,sales_channel,payment_method,currency_code,order_total
+10001,1,10,2025-02-01T13:15:00,COMPLETED,Online,Card,USD,105.98
+10002,2,20,2025-02-02T09:40:00,CANCELLED,Store,Card,GBP,79.99
+10003,3,20,2025-02-03T16:20:00,COMPLETED,Online,PayPal,GBP,129.99
+10004,4,30,2025-02-04T14:05:00,COMPLETED,Store,Card,CAD,39.98
+10005,5,99,2025-02-05T10:00:00,Completed,Online,Card,GBP,10.00

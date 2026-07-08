@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,phone,country_code,loyalty_tier,created_at,source_system
+1,Amelia,Stone,amelia.stone@example.com,555-0101,US,GOLD,2025-01-10T09:15:00,crm
+2,Noah,Clarke,noah.clarke@example.com,555-0102,UK,silver,2025-01-12T10:30:00,crm
+3,Ava,Patel,,555-0103,United Kingdom,,2025-01-14T08:45:00,web
+4,Liam,Nguyen,liam.nguyen@example.com,555-0104,CA,PLATINUM,2025-01-20T11:05:00,crm
+5,Ava,Patel,ava.patel@example.com,555-0105,GB,Gold,2025-01-21T15:20:00,web

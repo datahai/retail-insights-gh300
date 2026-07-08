@@ -1,0 +1,4 @@
+store_id,store_name,region,country_code,opened_date
+10,Seattle Central,North America,US,2020-05-01
+20,London West,EMEA,GB,2021-03-15
+30,Toronto Downtown,,CA,2022-07-20

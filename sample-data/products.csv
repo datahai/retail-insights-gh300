@@ -1,0 +1,6 @@
+product_id,sku,product_name,category_name,unit_price,standard_cost,is_active,created_at
+101,SKU-1001,Wireless Mouse,Accessories,25.99,10.00,1,2024-11-01T00:00:00
+102,SKU-1002,Mechanical Keyboard,Accessories,79.99,45.00,1,2024-11-02T00:00:00
+103,SKU-1003,USB-C Dock,Peripherals,129.99,95.00,1,2024-11-05T00:00:00
+104,SKU-1004,Laptop Sleeve,Accessories,19.99,22.00,1,2024-11-08T00:00:00
+105,SKU-1005,4K Monitor,Displays,349.99,250.00,0,2024-11-10T00:00:00
